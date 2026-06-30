@@ -1,0 +1,32 @@
+{
+  "name": "accranode",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/accrabasket/accranode#readme",
+  "bugs": {
+    "url": "https://github.com/accrabasket/accranode/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/accrabasket/accranode.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^1.15.2",
+    "cluster": "^0.7.7",
+    "crypto-js": "^3.1.8",
+    "ejs": "^2.4.2",
+    "express": "^4.22.2",
+    "express-session": "^1.13.0",
+    "mongodb": "^2.1.18",
+    "mysql2": "^3.11.0",
+    "urlencode": "^1.1.0",
+    "view-engine": "^1.1.1"
+  }
+}
